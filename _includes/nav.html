@@ -1,7 +1,10 @@
 <nav class="inner-nav wrap" aria-label="Navigation principale">
   <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/index.html' or page.url == '/' %} aria-current="page"{% endif %}>Accueil</a>
+  <a href="{{ '/actualites.html' | relative_url }}"{% if page.url == '/actualites.html' %} aria-current="page"{% endif %}>Actualités</a>
   <a href="{{ '/faq.html' | relative_url }}"{% if page.url == '/faq.html' %} aria-current="page"{% endif %}>FAQ</a>
   <a href="{{ '/elections.html' | relative_url }}"{% if page.url == '/elections.html' %} aria-current="page"{% endif %}>Élections 2026</a>
   <a href="{{ '/newsletter.html' | relative_url }}"{% if page.url == '/newsletter.html' %} aria-current="page"{% endif %}>Lettre d’information</a>
+  <a href="{{ '/adhesion.html' | relative_url }}"{% if page.url == '/adhesion.html' %} aria-current="page"{% endif %}>Adhérer</a>
+  <a href="mailto:sages.syndicat@gmail.com">Contact</a>
   <a class="nav-search-link" href="{{ '/rechercher.html' | relative_url }}"{% if page.url == '/rechercher.html' %} aria-current="page"{% endif %}>Rechercher sur le site</a>
 </nav>

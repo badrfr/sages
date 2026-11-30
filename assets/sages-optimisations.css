@@ -2,18 +2,16 @@
 .identity-copy .subtitle { font-size:clamp(18px, 2vw, 24px); line-height:1.35; }
 .identity-copy .subtitle.secondary { font-size:clamp(14px, 1.35vw, 17px); }
 .identity-copy { max-width:680px; }
-.head-actions { flex:none; white-space:nowrap; gap:12px; }
 .inner-nav { align-items:center; }
 .inner-nav .nav-search-link { margin-inline-start:auto; }
+.home-social-links { justify-content:flex-end; }
 .footergrid { grid-template-columns:repeat(3, minmax(0, 1fr)); }
 .footergrid section:last-child { justify-self:start; }
 .content img { max-width:100%; height:auto; }
 
 @media (max-width:760px) {
-  .head-actions { align-self:flex-end; }
   .footergrid { grid-template-columns:1fr 1fr; }
 }
 @media (max-width:520px) {
   .footergrid { grid-template-columns:1fr; }
-  .head-actions { white-space:normal; }
 }
