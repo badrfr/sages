@@ -14,7 +14,9 @@ permalink: /rechercher.html
 <script>
 window.addEventListener('DOMContentLoaded', function () {
   if (typeof PagefindUI === 'function') {
-    new PagefindUI({element:'#search', showSubResults:true, translations:{placeholder:'Mots-clés', clear_search:'Effacer', load_more:'Afficher plus'}});
+    const ui = new PagefindUI({element:'#search', showSubResults:true, translations:{placeholder:'Mots-clés', clear_search:'Effacer', load_more:'Afficher plus'}});
+    const query = new URLSearchParams(window.location.search).get('q');
+    if (query && query.trim()) ui.triggerSearch(query.trim());
   } else {
     document.getElementById('search').textContent = 'La recherche est momentanément indisponible.';
   }
