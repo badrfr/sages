@@ -66,3 +66,27 @@
   .footer-federation img { width:68px; }
   .footer-federation .footer-no-ia-logo { width:60px; }
 }
+
+.sages-footer {
+  background:#202b38;
+  color:#edf2f7;
+}
+.sages-footer .footer-menu h2 { color:inherit; font-size:16px; }
+.sages-footer .footer-menu ul { list-style:none; margin:0; padding:0; }
+.sages-footer .footer-menu li + li { margin-top:5px; }
+.sages-footer .footer-menu a,
+.sages-footer .footer-legal a { color:#cfdeeb; }
+.sages-footer .footer-menu a { text-decoration:none; }
+.sages-footer .footer-menu a:hover,
+.sages-footer .footer-menu a:focus-visible { color:#fff; text-decoration:underline; }
+.sages-footer .footer-links-row { border-color:#536374; }
+.sages-footer .footer-social-links img { filter:brightness(0) invert(1); }
+.sages-footer .footer-social-links a:hover { background:#384b5e; }
+.sages-footer .footer-federation {
+  background:#f3f6f9;
+  border-radius:4px;
+  padding:6px;
+  mix-blend-mode:normal;
+  isolation:isolate;
+}
+.sages-footer .footer-federation img { mix-blend-mode:multiply; }
