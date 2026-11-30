@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<main id="contenu">
+<div class="pagehead"><div class="wrap"><h1>{{ page.title | escape }}</h1>{% if page.date %}<p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d/%m/%Y' }}</time></p>{% endif %}</div></div>
+<article class="content">{{ content }}</article>
+</main>
