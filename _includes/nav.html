@@ -8,7 +8,7 @@
   <a href="mailto:sages.syndicat@gmail.com">Contact</a>
   <form class="nav-site-search" role="search" action="{{ '/rechercher.html' | relative_url }}" method="get">
     <label class="visually-hidden" for="sages-nav-query">Rechercher sur le site</label>
-    <input id="sages-nav-query" name="q" type="search" placeholder="Mot-clé…" aria-label="Mots-clés à rechercher sur le site" required>
-    <button type="submit">Rechercher sur le site</button>
+    <input id="sages-nav-query" name="q" type="search" placeholder="Mot-clé…" aria-label="Mots-clés à rechercher sur le site">
   </form>
+  <a class="nav-search-link" href="{{ '/rechercher.html' | relative_url }}"{% if page.url == '/rechercher.html' %} aria-current="page"{% endif %}>Rechercher sur le site</a>
 </nav>
