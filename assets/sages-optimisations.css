@@ -4,7 +4,7 @@
 .identity-copy { max-width:680px; }
 .inner-nav { align-items:center; }
 .inner-nav .nav-search-link { margin-inline-start:auto; }
-.home-social-links { justify-content:flex-end; }
+.footer .footer-social-links { margin-top:16px; border-top:1px solid var(--line); padding-inline:0; }
 .footergrid { grid-template-columns:repeat(3, minmax(0, 1fr)); }
 .footergrid section:last-child { justify-self:start; }
 .content img { max-width:100%; height:auto; }
