@@ -2,7 +2,11 @@
   <div class="identity">
     <a class="brand-logo" href="{{ '/index.html' | relative_url }}" aria-label="SAGES — accueil"><img src="{{ '/assets/logos/logo-sages.png' | relative_url }}" width="94" height="79" alt="Logo officiel du SAGES"></a>
     <div class="identity-copy">
-      <p class="subtitle">Syndicat des agrégés de l'enseignement supérieur</p>
+      {% if page.url == '/index.html' or page.url == '/' %}
+        <h1 class="subtitle">Syndicat des agrégés de l'enseignement supérieur</h1>
+      {% else %}
+        <p class="subtitle">Syndicat des agrégés de l'enseignement supérieur</p>
+      {% endif %}
       <p class="subtitle secondary">Agrégés (collège, lycée, CPGE) · PRAG et PRCE · Professeurs de chaire supérieure · Enseignants-chercheurs</p>
     </div>
     <img class="owl" src="{{ '/assets/logos/chouette-sages.png' | relative_url }}" width="49" height="77" alt="Chouette, emblème du SAGES" decoding="async">

@@ -1,5 +1,7 @@
 /* Ajustements communs : lisibilité et navigation sur tous les formats */
 .identity-copy .subtitle { font-size:clamp(18px, 2vw, 24px); line-height:1.35; }
+.identity-copy h1.subtitle { color:inherit; margin:0; }
+.restored-sections #restored-titre { font-size:20px; margin-bottom:9px; }
 .identity-copy .subtitle.secondary { font-size:clamp(14px, 1.35vw, 17px); }
 .identity-copy { max-width:680px; }
 .inner-nav { align-items:center; }
