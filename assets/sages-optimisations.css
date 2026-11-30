@@ -61,7 +61,8 @@
 .footer-federation .footer-no-ia-logo {width:88px;}
 
 @media (max-width:420px) {
-  .footer-links-main { column-gap:12px; }
+  .footer-links-main { flex-wrap:nowrap; column-gap:12px; }
+  .footer-links-main .footer-menu { min-width:0; }
   .footer-federation { gap:12px; }
   .footer-federation img { width:68px; }
   .footer-federation .footer-no-ia-logo { width:60px; }
@@ -93,5 +94,5 @@
 .sages-footer .footer-federation img { mix-blend-mode:multiply; }
 
 @media (max-width:420px) {
-  .sages-footer .footer-federation { gap:8px; padding:4px; }
+  .sages-footer .footer-federation { flex:none; gap:8px; padding:4px; }
 }
