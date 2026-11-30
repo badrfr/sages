@@ -10,8 +10,17 @@
 .nav-site-search input {width:130px;max-width:100%;padding:3px 6px;border:1px solid #c9d3de;border-radius:2px;background:#fff;color:#1a2733;font:inherit;font-size:13px;}
 .nav-site-search input:focus-visible {outline:3px solid #db9e31;outline-offset:2px;}
 @media (max-width:760px) {.inner-nav .nav-site-search {margin-inline-start:0;}}
-/* Une seule rangée de boutons monochromes, rapprochés, en bas de chaque page. */
-.footer .footer-social-links {gap:5px; margin-top:12px; padding:10px 0 0; border-top:1px solid var(--line);}
+.footer-links-row {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px 22px;
+  margin-top:12px;
+  padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.footer .footer-social-links {gap:5px; padding:0;}
 .footer .footer-social-links a {width:34px; height:34px;}
 .footer .footer-social-links img {filter:grayscale(1); max-width:31px; max-height:31px; transition:filter .18s ease;}
 /* Les images historiques sont déjà souvent grises : grayscale(0) ne suffit pas.
@@ -47,12 +56,13 @@
 .footer .footer-legal {padding-top:7px; font-size:12px;}
 .footer .footer-legal a {color:var(--link);}
 
-/* Logo de la fédération FAEN : lien discret au pied de page. */
-.footer .footer-federation {padding-top:10px;}
-.footer .footer-federation a {display:inline-block;line-height:0;}
-.footer .footer-federation img {display:block;max-width:100px;height:auto;filter:none;}
-.footer .footer-federation a:focus-visible {outline:3px solid #db9e31;outline-offset:3px;}
-
-/* FAEN et Non à l'IA : seuls ajouts au pied de page précédent. */
-.footer .footer-federation {display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
-.footer .footer-federation .footer-no-ia-logo {display:block;max-width:88px;height:auto;filter:none;}
+.footer-federation {
+  display:flex;
+  align-items:center;
+  gap:22px;
+  margin-inline-start:auto;
+  mix-blend-mode:multiply;
+}
+.footer-federation a {display:block;}
+.footer-federation img {display:block; width:100px; height:auto;}
+.footer-federation .footer-no-ia-logo {width:88px;}
