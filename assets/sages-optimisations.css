@@ -46,3 +46,9 @@
 /* Lien Mentions légales immédiatement après les icônes sociales, tout en bas. */
 .footer .footer-legal {padding-top:7px; font-size:12px;}
 .footer .footer-legal a {color:var(--link);}
+
+/* Logo de la fédération FAEN : lien discret au pied de page. */
+.footer .footer-federation {padding-top:10px;}
+.footer .footer-federation a {display:inline-block;line-height:0;}
+.footer .footer-federation img {display:block;max-width:100px;height:auto;filter:none;}
+.footer .footer-federation a:focus-visible {outline:3px solid #db9e31;outline-offset:3px;}
