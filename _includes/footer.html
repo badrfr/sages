@@ -1,9 +1,7 @@
-<footer class="footer"><div class="wrap footergrid">
-  <section><h2>SAGES</h2><p>Information et représentation des agrégés, PRAG, PRCE et enseignants du supérieur.</p></section>
-  <section><h2>Accès utiles</h2><p><a href="{{ '/adhesion.html' | relative_url }}">Adhésion</a><br><a href="{{ '/newsletter.html' | relative_url }}">Lettre d’information</a><br><a href="{{ '/liens.html' | relative_url }}">Liens utiles</a></p></section>
-  <section><h2>Contact et informations</h2><p><a href="mailto:sages.syndicat@gmail.com">Contacter le SAGES</a></p></section>
-</div>
-<nav class="wrap social-links footer-social-links" aria-label="Réseaux sociaux et flux RSS du SAGES">
+<footer class="footer sages-footer">
+  <div class="footer-social-band">
+    <div class="wrap footer-social-band-inner">
+      <nav class="social-links footer-social-links" aria-label="Réseaux sociaux et flux RSS du SAGES">
     <a href="https://x.com/PragPrce" aria-label="SAGES sur X"><img src="{{ '/assets/logos/logo_X.png' | relative_url }}" width="28" height="28" alt="X"></a>
     <a href="https://piaille.fr/@sages" aria-label="SAGES sur Mastodon"><img src="{{ '/assets/logos/bouton_Mastodon.png' | relative_url }}" width="28" height="28" alt="Mastodon"></a>
     <a href="https://www.facebook.com/SAGES-110801441555280" aria-label="SAGES sur Facebook"><img src="{{ '/assets/logos/bouton_FB.png' | relative_url }}" width="28" height="28" alt="Facebook"></a>
@@ -13,10 +11,27 @@
     <a href="https://prag-prce.blogspot.com/" aria-label="Blog du SAGES"><img src="{{ '/assets/logos/bouton_Blogger.png' | relative_url }}" width="31" height="28" alt="Blogger"></a>
     <a href="{{ '/flux_RSS_SAGES.xml' | relative_url }}" aria-label="Flux RSS du SAGES"><img src="{{ '/assets/logos/logoRSS.png' | relative_url }}" width="28" height="28" alt="RSS"></a>
   </nav>
-  <div class="wrap footer-federation">
-    <a href="https://www.faen.org/" target="_blank" rel="noopener noreferrer" aria-label="Site de la Fédération Autonome de l'Éducation Nationale (FAEN)">
-      <img src="{{ '/logofaen.jpg' | relative_url }}" alt="Logo de la FAEN — Fédération Autonome de l'Éducation Nationale" width="100" loading="lazy" decoding="async">
-    </a>
+    </div>
   </div>
-  <div class="wrap footer-legal"><a href="{{ '/mentions-legales.html' | relative_url }}">Mentions légales</a></div>
+  <div class="footer-main-band">
+    <div class="wrap footer-main-inner">
+      <div class="footer-qlac">
+        <img src="{{ '/logo_QLAC.png' | relative_url }}" alt="Logo SAGES QLAC" width="82" loading="lazy" decoding="async">
+      </div>
+      <address class="footer-contact">
+        <span>Nous joindre :</span>
+        <span>Adresse postale : SAGES 8 rue Colbert 06110 LE CANNET</span>
+        <span>Contacts courriel :</span>
+        <span>Présidence : <a href="mailto:president.sages@gmail.com">president.sages@gmail.com</a></span>
+        <span>Secrétariat général : <a href="mailto:sages.syndicat@gmail.com">sages.syndicat@gmail.com</a></span>
+      </address>
+      <a class="footer-faen" href="https://www.faen.org/" target="_blank" rel="noopener noreferrer" aria-label="Site de la Fédération Autonome de l'Éducation Nationale">
+        <img src="{{ '/logofaen.jpg' | relative_url }}" alt="Logo FAEN" width="100" loading="lazy" decoding="async">
+      </a>
+      <div class="footer-no-ia">
+        <img src="{{ '/images/logo_sans_IA.png' | relative_url }}" alt="Logo Non à l'IA" width="88" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="wrap footer-legal"><a href="{{ '/mentions-legales.html' | relative_url }}">Mentions légales</a></div>
+  </div>
 </footer>
