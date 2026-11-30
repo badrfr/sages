@@ -1,0 +1,12 @@
+{% if site.posts.size > 0 %}
+<section class="cms-news" aria-labelledby="cms-news-title">
+<h3 id="cms-news-title">Dernières publications</h3>
+{% for post in site.posts limit:5 %}
+<article class="news-entry">
+<time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time>
+<h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+{% if post.description %}<p>{{ post.description | escape }}</p>{% else %}<p>{{ post.excerpt | strip_html | truncatewords: 24 }}</p>{% endif %}
+</article>
+{% endfor %}
+</section>
+{% endif %}
