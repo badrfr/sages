@@ -1,0 +1,31 @@
+title: SAGES
+description: Syndicat des agrégés de l'enseignement supérieur
+url: https://badrfr.github.io
+baseurl: /sages
+encoding: utf-8
+markdown: kramdown
+permalink: /actualites/:year/:month/:day/:title/
+collections:
+  contenus:
+    output: true
+    permalink: /contenus/:name/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+  - scope:
+      path: ""
+      type: contenus
+    values:
+      layout: article
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - node_modules
+  - scripts
+  - .github
+  - .jekyll-src
+  - _site
