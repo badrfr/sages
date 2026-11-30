@@ -1,0 +1,23 @@
+---
+layout: default
+title: Rechercher sur le site
+description: Recherche interne dans les publications et archives du SAGES
+permalink: /rechercher.html
+---
+<main id="contenu">
+<div class="pagehead"><div class="wrap"><h1>Rechercher sur le site du SAGES</h1><p>Recherche dans les pages et archives indexées.</p></div></div>
+<div class="content">
+<div id="search" role="search" aria-label="Recherche interne"></div>
+<noscript>Activez JavaScript pour utiliser la recherche interne. <a href="ressources.html">Consulter les archives</a>.</noscript>
+<link href="{{ '/pagefind/pagefind-ui.css' | relative_url }}" rel="stylesheet">
+<script src="{{ '/pagefind/pagefind-ui.js' | relative_url }}"></script>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  if (typeof PagefindUI === 'function') {
+    new PagefindUI({element:'#search', showSubResults:true, translations:{placeholder:'Mots-clés', clear_search:'Effacer', load_more:'Afficher plus'}});
+  } else {
+    document.getElementById('search').textContent = 'La recherche est momentanément indisponible.';
+  }
+});
+</script>
+</div></main>
