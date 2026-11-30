@@ -104,7 +104,7 @@
         </details>
         <a class="restored-direct" href="liens.html">Liens utiles</a>
         <a class="restored-direct" href="ressources.html">Toutes les ressources et archives</a>
-        <form id="search-sages" class="site-search" role="search" action="https://www.google.com/search" method="get">
+        <form id="search-sages" class="site-search" role="search" action="rechercher.html" method="get">
           <label for="search-sages-q">Rechercher sur le site du SAGES</label>
           <input id="search-sages-q" type="search" name="q" placeholder="Mots-clés" required>
           <button type="submit">Rechercher</button>
@@ -148,11 +148,6 @@
       <section><h2>Contact et informations</h2><p><a href="mailto:sages.syndicat@gmail.com">Contacter le SAGES</a><br><a href="mentions-legales.html">Mentions légales</a></p></section>
     </div>
   </footer>
-<script>
-document.getElementById('search-sages').addEventListener('submit', function (event) {
-  const input = document.getElementById('search-sages-q');
-  input.value = 'site:badrfr.github.io/sages/ ' + input.value.trim();
-});
-</script>
+
 </body>
 </html>
