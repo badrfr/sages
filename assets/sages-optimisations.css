@@ -90,3 +90,7 @@
   isolation:isolate;
 }
 .sages-footer .footer-federation img { mix-blend-mode:multiply; }
+
+@media (max-width:420px) {
+  .sages-footer .footer-federation { gap:8px; padding:4px; }
+}
