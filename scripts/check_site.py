@@ -12,7 +12,10 @@ for file in files:
     if file.relative_to(root).parts[0] == 'admin' or file.name.startswith('apercu-'):
         continue
     text = file.read_text(encoding='utf-8')
-    if 'class="inner-nav wrap"' not in text or 'class="footer"' not in text:
+    # Accept additional CSS classes and any class ordering in shared components.
+    nav_ok = bool(re.search(r'<nav\\b[^>]*class=["\\\'][^"\\\']*\\binner-nav\\b[^"\\\']*["\\\']', text, re.I))
+    footer_ok = bool(re.search(r'<footer\\b[^>]*class=["\\\'][^"\\\']*\\bfooter\\b[^"\\\']*["\\\']', text, re.I))
+    if not nav_ok or not footer_ok:
         errors.append(f"{file.relative_to(root)}: shared layout missing")
     if 'href="/sages/faq.html"' not in text:
         errors.append(f"{file.relative_to(root)}: FAQ navigation missing")
