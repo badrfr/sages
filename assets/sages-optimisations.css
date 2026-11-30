@@ -83,7 +83,6 @@
 .sages-footer .footer-legal a:focus-visible { color:#fff; }
 .sages-footer .footer-links-row { border-color:#536374; }
 .sages-footer .footer-social-links img { filter:brightness(0) invert(1); }
-.sages-footer .footer-social-links a:hover { background:#384b5e; }
 .sages-footer .footer-federation { mix-blend-mode:normal; }
 .sages-footer .footer-federation > a,
 .sages-footer .footer-federation > img {
@@ -94,3 +93,29 @@
 @media (max-width:420px) {
   .sages-footer .footer-federation { flex:none; gap:12px; }
 }
+
+.sages-footer .footer-social-links a {
+  position:relative;
+}
+.sages-footer .footer-social-links a:is(:hover, :focus-visible) {
+  background:#f3f6f9;
+}
+.sages-footer .footer-social-links a:is(:hover, :focus-visible) img {
+  opacity:0;
+}
+.sages-footer .footer-social-links a:is(:hover, :focus-visible)::after {
+  content:"";
+  position:absolute;
+  width:24px;
+  height:24px;
+  background:var(--social-brand);
+  mask:var(--social-icon) center / contain no-repeat;
+}
+.sages-footer .footer-social-links a:has(img[src$="/x.svg"]) { --social-brand:#000; --social-icon:url("logos/social/x.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/mastodon.svg"]) { --social-brand:#6364ff; --social-icon:url("logos/social/mastodon.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/facebook.svg"]) { --social-brand:#0866ff; --social-icon:url("logos/social/facebook.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/linkedin.svg"]) { --social-brand:#0a66c2; --social-icon:url("logos/social/linkedin.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/bluesky.svg"]) { --social-brand:#0085ff; --social-icon:url("logos/social/bluesky.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/youtube.svg"]) { --social-brand:#ff0033; --social-icon:url("logos/social/youtube.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/blogger.svg"]) { --social-brand:#ff5722; --social-icon:url("logos/social/blogger.svg"); }
+.sages-footer .footer-social-links a:has(img[src$="/rss.svg"]) { --social-brand:#f26522; --social-icon:url("logos/social/rss.svg"); }
