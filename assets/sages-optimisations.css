@@ -10,11 +10,11 @@
 .nav-site-search input {width:130px;max-width:100%;padding:3px 6px;border:1px solid #c9d3de;border-radius:2px;background:#fff;color:#1a2733;font:inherit;font-size:13px;}
 .nav-site-search input:focus-visible {outline:3px solid #db9e31;outline-offset:2px;}
 @media (max-width:760px) {.inner-nav .nav-site-search {margin-inline-start:0;}}
-/* Boutons historiques sous la navigation, monochromes et rapprochés. */
-.header-social-links {gap:5px; padding:6px 0 7px; border-bottom:1px solid var(--line);}
-.header-social-links a {width:34px; height:34px;}
-.header-social-links img {filter:grayscale(1); max-width:31px; max-height:31px;}
-.header-social-links a:hover img, .header-social-links a:focus-visible img {filter:grayscale(1); opacity:.78;}
+/* Une seule rangée de boutons monochromes, rapprochés, en bas de chaque page. */
+.footer .footer-social-links {gap:5px; margin-top:12px; padding:10px 0 0; border-top:1px solid var(--line);}
+.footer .footer-social-links a {width:34px; height:34px;}
+.footer .footer-social-links img {filter:grayscale(1); max-width:31px; max-height:31px;}
+.footer .footer-social-links a:hover img, .footer .footer-social-links a:focus-visible img {opacity:.78;}
 .footergrid { grid-template-columns:repeat(3, minmax(0, 1fr)); }
 .footergrid section:last-child { justify-self:start; }
 .content img { max-width:100%; height:auto; }
