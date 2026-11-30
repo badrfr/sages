@@ -1,0 +1,25 @@
+media:
+  input: assets/uploads
+  output: /sages/assets/uploads
+content:
+  - name: actualites
+    label: Actualités
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename: '{year}-{month}-{day}-{primary}.md'
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: description, label: Résumé, type: text }
+      - { name: body, label: Contenu, type: rich-text, required: true }
+  - name: contenus
+    label: Pages éditoriales
+    type: collection
+    path: _contenus
+    format: yaml-frontmatter
+    filename: '{primary}.md'
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - { name: body, label: Contenu, type: rich-text, required: true }

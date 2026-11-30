@@ -14,14 +14,15 @@ Vérifier que la source de GitHub Pages est « GitHub Actions ».
 Les liens historiques sont vérifiés par `scripts/check_site.py`.
 
 ## Administration
-L'interface Decap CMS est accessible sous `/sages/admin/`, **mais elle ne
-permet pas encore de se connecter** : il faut héberger un proxy OAuth GitHub,
-ajouter son URL dans `admin/config.yml` (base_url, auth_endpoint), configurer
-l'application OAuth et limiter les droits des rédacteurs. Ne jamais placer
-de secret client OAuth dans le dépôt. Une fois la connexion fonctionnelle,
-les collections Actualités et Pages éditoriales sont éditables.
-Les 159 pages HTML historiques ne sont pas toutes éditables directement
-dans Decap : leur contenu est conservé et reste modifiable dans Git.
+
+L’[administration du SAGES](https://badrfr.github.io/sages/admin/) donne accès à Pages CMS.
+Au premier accès, connectez-vous avec GitHub et installez l’application Pages CMS
+sur le seul dépôt `badrfr/sages`. Aucun service OAuth propre au SAGES n’est nécessaire.
+
+La collection « Actualités » enregistre dans `_posts`. Après le déploiement GitHub
+Pages, les derniers articles apparaissent dans le fil d’actualité.
+La collection « Pages éditoriales » enregistre dans `_contenus`.
+Les pages HTML historiques restent modifiables dans Git.
 
 ## Recherche
 Pagefind est généré après Jekyll, indexe le HTML publié et fournit la recherche
@@ -38,6 +39,5 @@ python3 scripts/check_site.py _site
 
 ## Points à valider
 - Build GitHub Actions et publication finale.
-- Authentification externe Decap CMS.
 - Contrôle visuel mobile et audit d'accessibilité.
 - Liens vers PDF et ressources historiques.
