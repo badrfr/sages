@@ -1,8 +1,13 @@
-<footer class="footer"><div class="wrap footergrid">
-  <section><h2>SAGES</h2><p>Information et représentation des agrégés, PRAG, PRCE et enseignants du supérieur.</p></section>
-  <section><h2>Accès utiles</h2><p><a href="{{ '/adhesion.html' | relative_url }}">Adhésion</a><br><a href="{{ '/newsletter.html' | relative_url }}">Lettre d’information</a><br><a href="{{ '/liens.html' | relative_url }}">Liens utiles</a></p></section>
-  <section><h2>Contact et informations</h2><p><a href="mailto:sages.syndicat@gmail.com">Contacter le SAGES</a></p></section>
-</div>
+<footer class="footer">
+  <div class="wrap footer-links-main">
+    <section><h2>Accès utiles</h2><p><a href="{{ '/adhesion.html' | relative_url }}">Adhésion</a><br><a href="{{ '/newsletter.html' | relative_url }}">Lettre d’information</a><br><a href="{{ '/liens.html' | relative_url }}">Liens utiles</a><br><a href="mailto:sages.syndicat@gmail.com">Contacter le SAGES</a></p></section>
+    <div class="footer-federation">
+      <a href="https://www.faen.org/" target="_blank" rel="noopener noreferrer" aria-label="Site de la Fédération Autonome de l'Éducation Nationale (FAEN)">
+        <img src="{{ '/logofaen.jpg' | relative_url }}" alt="Logo de la FAEN — Fédération Autonome de l'Éducation Nationale" width="100" loading="lazy" decoding="async">
+      </a>
+      <img class="footer-no-ia-logo" src="{{ '/images/logoia-double-ponctuation.jpg' | relative_url }}" alt="Logo Non à l'IA" width="88" loading="lazy" decoding="async">
+    </div>
+  </div>
   <div class="wrap footer-links-row">
     <nav class="social-links footer-social-links" aria-label="Réseaux sociaux et flux RSS du SAGES">
       <a href="https://x.com/PragPrce" aria-label="SAGES sur X"><img src="{{ '/assets/logos/social/x.svg' | relative_url }}" width="24" height="24" alt=""></a>
@@ -14,12 +19,6 @@
       <a href="https://prag-prce.blogspot.com/" aria-label="Blog du SAGES"><img src="{{ '/assets/logos/social/blogger.svg' | relative_url }}" width="24" height="24" alt=""></a>
       <a href="{{ '/flux_RSS_SAGES.xml' | relative_url }}" aria-label="Flux RSS du SAGES"><img src="{{ '/assets/logos/social/rss.svg' | relative_url }}" width="24" height="24" alt=""></a>
     </nav>
-    <div class="footer-federation">
-      <a href="https://www.faen.org/" target="_blank" rel="noopener noreferrer" aria-label="Site de la Fédération Autonome de l'Éducation Nationale (FAEN)">
-        <img src="{{ '/logofaen.jpg' | relative_url }}" alt="Logo de la FAEN — Fédération Autonome de l'Éducation Nationale" width="100" loading="lazy" decoding="async">
-      </a>
-      <img class="footer-no-ia-logo" src="{{ '/images/logoia-double-ponctuation.jpg' | relative_url }}" alt="Logo Non à l'IA" width="88" loading="lazy" decoding="async">
-    </div>
   </div>
   <div class="wrap footer-legal"><a href="{{ '/mentions-legales.html' | relative_url }}">Mentions légales</a></div>
 </footer>

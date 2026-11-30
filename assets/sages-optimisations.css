@@ -12,12 +12,14 @@
 .nav-site-search button:hover {background:var(--link);}
 .nav-site-search :is(input, button):focus-visible {outline:3px solid #db9e31;outline-offset:2px;}
 @media (max-width:760px) {.inner-nav .nav-site-search {margin-inline-start:0;}}
-.footer-links-row {
+.footer-links-main {
   display:flex;
   flex-wrap:wrap;
   align-items:center;
   justify-content:space-between;
   gap:10px 22px;
+}
+.footer-links-row {
   margin-top:12px;
   padding-top:10px;
   border-top:1px solid var(--line);
