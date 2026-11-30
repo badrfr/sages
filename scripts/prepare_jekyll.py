@@ -49,6 +49,8 @@ def convert(source, rel):
             tag = tag[:-1] + ' decoding="async">'
         return tag
     fragment = IMG.sub(img_hint, fragment)
+    if rel.as_posix() == 'index.html':
+        fragment = fragment.replace('<!-- SAGES_RECENT_POSTS -->', '{% endraw %}{% include recent-posts.html %}{% raw %}')
     permalink = '/' + rel.as_posix()
     metadata = (
         '---\n'
