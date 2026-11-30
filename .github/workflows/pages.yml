@@ -1,36 +1,53 @@
-name: Publication du site SAGES
-
+name: Publication Jekyll et recherche SAGES
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: pages
   cancel-in-progress: true
-
 jobs:
   deploy:
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
-      - name: Récupérer le code
+      - name: Récupérer le dépôt
         uses: actions/checkout@v4
+      - name: Préparer les pages historiques sans changer les sources
+        run: python3 scripts/prepare_jekyll.py
+      - name: Installer Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Compiler Jekyll
+        run: bundle exec jekyll build --source .jekyll-src --destination _site --config .jekyll-src/_config.yml
+      - name: Installer Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Construire l'index de recherche Pagefind
+        run: npx --yes pagefind@1.4.0 --site _site --glob "**/*.html"
+      - name: Contrôler les pages clés
+        run: |
+          test -f _site/index.html
+          test -f _site/historique_SAGES.html
+          test -f _site/faq.html
+          test -f _site/rechercher.html
+          test -f _site/pagefind/pagefind.js
+          python3 scripts/check_site.py _site
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Préparer les fichiers statiques
+      - name: Téléverser le site compilé
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
-      - name: Publier
+          path: _site
+      - name: Déployer
         id: deployment
         uses: actions/deploy-pages@v4
