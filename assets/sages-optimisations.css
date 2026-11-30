@@ -14,7 +14,17 @@
 .footer .footer-social-links {gap:5px; margin-top:12px; padding:10px 0 0; border-top:1px solid var(--line);}
 .footer .footer-social-links a {width:34px; height:34px;}
 .footer .footer-social-links img {filter:grayscale(1); max-width:31px; max-height:31px; transition:filter .18s ease;}
-.footer .footer-social-links a:hover img, .footer .footer-social-links a:focus-visible img {filter:grayscale(0); opacity:1;}
+/* Les images historiques sont déjà souvent grises : grayscale(0) ne suffit pas.
+   Coloriser explicitement les pixels au survol, même si le fichier source est monochrome. */
+.footer .footer-social-links a:nth-child(1) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(160deg);}
+.footer .footer-social-links a:nth-child(2) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(235deg);}
+.footer .footer-social-links a:nth-child(3) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(175deg);}
+.footer .footer-social-links a:nth-child(4) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(180deg);}
+.footer .footer-social-links a:nth-child(5) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(170deg);}
+.footer .footer-social-links a:nth-child(6) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(320deg);}
+.footer .footer-social-links a:nth-child(7) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(345deg);}
+.footer .footer-social-links a:nth-child(8) {--social-hover-filter:sepia(1) saturate(7) hue-rotate(345deg);}
+.footer .footer-social-links a:hover img, .footer .footer-social-links a:focus-visible img {filter:var(--social-hover-filter); opacity:1;}
 .footergrid { grid-template-columns:repeat(3, minmax(0, 1fr)); }
 .footergrid section:last-child { justify-self:start; }
 .content img { max-width:100%; height:auto; }
