@@ -32,3 +32,7 @@
 .sages-engagements ul {margin:0; padding-left:20px;}
 .sages-engagements li {font-size:14px; line-height:1.55; margin:3px 0;}
 @media (max-width:760px) {.sages-engagements {padding:10px 12px;} .sages-engagements li {font-size:13px;}}
+
+/* Lien Mentions légales immédiatement après les icônes sociales, tout en bas. */
+.footer .footer-legal {padding-top:7px; font-size:12px;}
+.footer .footer-legal a {color:var(--link);}
