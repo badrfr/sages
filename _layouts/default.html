@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183d66">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/sobriete.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/sobriete-secondary.css' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="Actualités du SAGES" href="{{ '/flux_RSS_SAGES.xml' | relative_url }}">
+  <title>{{ page.title | default: site.title | escape }} | SAGES</title>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+{% include header.html %}
+{% include nav.html %}
+{{ content }}
+{% include footer.html %}
+</body>
+</html>
