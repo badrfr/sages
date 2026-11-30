@@ -53,35 +53,6 @@
 .footer .footer-federation img {display:block;max-width:100px;height:auto;filter:none;}
 .footer .footer-federation a:focus-visible {outline:3px solid #db9e31;outline-offset:3px;}
 
-
-/* Pied de page historique : bande réseaux turquoise, bande informations vert clair. */
-.sages-footer {padding:0; border-top:0; background:#d2f5af;}
-.sages-footer .footer-social-band {background:linear-gradient(to right,#cff5f5 0 30%,#f7edce 30% 100%);}
-.sages-footer .footer-social-band-inner {min-height:130px; display:flex; align-items:center;}
-.sages-footer .footer-social-links {display:grid; grid-template-columns:repeat(4,36px); gap:9px 7px; width:max-content; margin:0; padding:9px 2px; border:0;}
-.sages-footer .footer-social-links a {width:36px;height:36px; border:0; background:transparent;}
-.sages-footer .footer-social-links img {max-width:35px; max-height:35px;}
-.sages-footer .footer-main-band {background:#d2f5af; color:#111;}
-.sages-footer .footer-main-inner {display:grid;grid-template-columns:120px minmax(0,1fr) 125px 100px;align-items:center;gap:22px;min-height:128px;padding:12px 0;}
-.sages-footer .footer-qlac img {display:block;max-width:82px;height:auto;}
-.sages-footer .footer-contact {font-style:normal;text-align:center;line-height:1.2;font-size:15px;display:flex;flex-direction:column;}
-.sages-footer .footer-contact a {color:inherit;text-decoration:none;}
-.sages-footer .footer-contact a:hover,.sages-footer .footer-contact a:focus-visible {text-decoration:underline;}
-.sages-footer .footer-faen img {display:block;max-width:100px;height:auto;}
-.sages-footer .footer-no-ia img {display:block;max-width:88px;height:auto;}
-.sages-footer .footer-legal {padding:5px 0 12px;text-align:center;font-size:12px;}
-.sages-footer .footer-legal a {color:#183d66;}
-@media (max-width:760px) {
-  .sages-footer .footer-social-band {background:#cff5f5;}
-  .sages-footer .footer-social-band-inner {min-height:0;justify-content:center;}
-  .sages-footer .footer-main-inner {grid-template-columns:90px minmax(0,1fr);gap:14px;padding:14px 0;}
-  .sages-footer .footer-contact {font-size:13px;}
-  .sages-footer .footer-faen,.sages-footer .footer-no-ia {justify-self:center;}
-}
-@media (max-width:440px) {
-  .sages-footer .footer-main-inner {grid-template-columns:1fr 1fr;gap:14px;}
-  .sages-footer .footer-contact {grid-column:1 / -1;grid-row:1;}
-  .sages-footer .footer-qlac {justify-self:center;}
-  .sages-footer .footer-faen {justify-self:center;}
-  .sages-footer .footer-no-ia {grid-column:1 / -1;justify-self:center;}
-}
+/* FAEN et Non à l'IA : seuls ajouts au pied de page précédent. */
+.footer .footer-federation {display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+.footer .footer-federation .footer-no-ia-logo {display:block;max-width:88px;height:auto;filter:none;}
