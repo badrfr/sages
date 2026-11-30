@@ -75,10 +75,11 @@
 .sages-footer .footer-menu ul { list-style:none; margin:0; padding:0; }
 .sages-footer .footer-menu li + li { margin-top:5px; }
 .sages-footer .footer-menu a,
-.sages-footer .footer-legal a { color:#cfdeeb; }
-.sages-footer .footer-menu a { text-decoration:none; }
+.sages-footer .footer-legal a { color:#cfdeeb; text-decoration:none; }
 .sages-footer .footer-menu a:hover,
-.sages-footer .footer-menu a:focus-visible { color:#fff; text-decoration:underline; }
+.sages-footer .footer-menu a:focus-visible,
+.sages-footer .footer-legal a:hover,
+.sages-footer .footer-legal a:focus-visible { color:#fff; }
 .sages-footer .footer-links-row { border-color:#536374; }
 .sages-footer .footer-social-links img { filter:brightness(0) invert(1); }
 .sages-footer .footer-social-links a:hover { background:#384b5e; }
