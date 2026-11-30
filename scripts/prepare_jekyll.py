@@ -47,6 +47,8 @@ def convert(source, rel):
         tag = match.group(0)
         if 'decoding=' not in tag.lower():
             tag = tag[:-1] + ' decoding="async">'
+        if 'loading=' not in tag.lower():
+            tag = tag[:-1] + ' loading="lazy">'
         return tag
     fragment = IMG.sub(img_hint, fragment)
     if rel.as_posix() == 'index.html':
