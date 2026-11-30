@@ -15,7 +15,7 @@
 .footer-links-main {
   display:flex;
   flex-wrap:wrap;
-  align-items:center;
+  align-items:flex-start;
   justify-content:space-between;
   gap:10px 22px;
 }
@@ -51,7 +51,7 @@
 
 .footer-federation {
   display:flex;
-  align-items:center;
+  align-items:flex-start;
   gap:22px;
   margin-inline-start:auto;
   mix-blend-mode:multiply;
@@ -59,3 +59,10 @@
 .footer-federation a {display:block;}
 .footer-federation img {display:block; width:100px; height:auto;}
 .footer-federation .footer-no-ia-logo {width:88px;}
+
+@media (max-width:420px) {
+  .footer-links-main { column-gap:12px; }
+  .footer-federation { gap:12px; }
+  .footer-federation img { width:68px; }
+  .footer-federation .footer-no-ia-logo { width:60px; }
+}
