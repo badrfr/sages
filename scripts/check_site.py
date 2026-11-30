@@ -13,8 +13,8 @@ for file in files:
         continue
     text = file.read_text(encoding='utf-8')
     # Accept additional CSS classes and any class ordering in shared components.
-    nav_ok = bool(re.search(r'<nav\b[^>]*class=["\\'][^"\\']*\binner-nav\b[^"\\']*["\\']', text, re.I))
-    footer_ok = bool(re.search(r'<footer\b[^>]*class=["\\'][^"\\']*\bfooter\b[^"\\']*["\\']', text, re.I))
+    nav_ok = bool(re.search(r'<nav\b[^>]*class="[^"]*\binner-nav\b[^"]*"', text, re.I))
+    footer_ok = bool(re.search(r'<footer\b[^>]*class="[^"]*\bfooter\b[^"]*"', text, re.I))
     if not nav_ok or not footer_ok:
         errors.append(f"{file.relative_to(root)}: shared layout missing")
     if 'href="/sages/faq.html"' not in text:
