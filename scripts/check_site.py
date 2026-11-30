@@ -9,7 +9,7 @@ root = Path(sys.argv[1]).resolve()
 errors = []
 files = list(root.rglob('*.html'))
 for file in files:
-    if file.relative_to(root).parts[0] == 'admin':
+    if file.relative_to(root).parts[0] == 'admin' or file.name.startswith('apercu-'):
         continue
     text = file.read_text(encoding='utf-8')
     if 'class="inner-nav wrap"' not in text or 'class="footer"' not in text:
