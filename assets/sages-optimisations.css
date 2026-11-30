@@ -1,0 +1,12 @@
+/* Ajustements communs : lisibilité et navigation sur tous les formats */
+.identity-copy .subtitle {font-size:clamp(15px,1.35vw,18px);line-height:1.35}
+.identity-copy .subtitle.secondary {font-size:clamp(13px,1.12vw,15px)}
+.identity-copy {max-width:680px}
+.head-actions {white-space:nowrap;gap:12px}
+.inner-nav {align-items:center}
+.inner-nav .nav-search-link {margin-left:auto}
+.footergrid {grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr)}
+.footergrid section:last-child {justify-self:start}
+.content img {max-width:100%;height:auto}
+@media(max-width:760px){.inner-nav .nav-search-link{margin-left:0}.identity-copy .subtitle{font-size:15px}.identity-copy .subtitle.secondary{font-size:13px}.footergrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footergrid{grid-template-columns:1fr}.head-actions{white-space:normal}}
