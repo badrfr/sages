@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183d66">
+  <script>try{var t=localStorage.getItem("sages-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/sobriete.css' | relative_url }}">
@@ -18,5 +19,17 @@
 {% include nav.html %}
 {{ content }}
 {% include footer.html %}
+<script>
+(function(){
+  var root=document.documentElement,select=document.getElementById("sages-theme-select");
+  if(!select)return;
+  var stored="auto";try{stored=localStorage.getItem("sages-theme")||"auto";}catch(e){}
+  if(!["auto","light","dark"].includes(stored))stored="auto";
+  select.value=stored;
+  function apply(value){if(value==="auto")root.removeAttribute("data-theme");else root.dataset.theme=value;try{localStorage.setItem("sages-theme",value);}catch(e){}}
+  apply(stored);
+  select.addEventListener("change",function(){apply(select.value);});
+})();
+</script>
 </body>
 </html>
