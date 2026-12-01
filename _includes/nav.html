@@ -6,6 +6,7 @@
   <a href="{{ '/newsletter.html' | relative_url }}"{% if page.url == '/newsletter.html' %} aria-current="page"{% endif %}>Lettre d’information</a>
   <a href="{{ '/adhesion.html' | relative_url }}"{% if page.url == '/adhesion.html' %} aria-current="page"{% endif %}>Adhérer</a>
   <a href="mailto:sages.syndicat@gmail.com">Contact</a>
+  <div class="sages-theme-control"><label for="sages-theme-select">Affichage</label><select id="sages-theme-select" aria-label="Thème d’affichage"><option value="auto">◉ Auto</option><option value="light">☀ Clair</option><option value="dark">☾ Sombre</option></select></div>
   <form class="nav-site-search" role="search" action="{{ '/rechercher.html' | relative_url }}" method="get">
     <label class="visually-hidden" for="sages-nav-query">Rechercher sur le site</label>
     <input id="sages-nav-query" name="q" type="search" placeholder="Mot-clé…" aria-label="Mots-clés à rechercher sur le site">
