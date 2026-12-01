@@ -51,7 +51,12 @@
 
 .footer-federation {
   display:flex;
-  align-items:flex-start;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  margin:0;
+  text-align:center;
+  font-size:12px;
   margin-inline-start:auto;
 }
 .footer-federation .footer-no-ia-logo {display:block; width:88px; height:auto;}
